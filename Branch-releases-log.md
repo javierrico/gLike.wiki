@@ -39,7 +39,7 @@
 
       MDM_V00_03_04 (July 28, 2017): Fix smearing of dN/dE*Aeff by migration matrix and eReso+eBias; if no MIACTIRFandData object is found in input file, try CTAIRF format
 
-    MDM_V00_04 (Oct 20, 2017): branch including the possibility of creating dNdE histograms with TF1 objects; include the possibity of defining dNdE as monochormatic line in the rc file and jointLklDM.C
+    MDM_V00_04 (Oct 20, 2017): branch including the possibility of creating dNdE histograms with TF1 objects; include the possibility of defining dNdE as monochromatic line in the rc file and jointLklDM.C
 
       MDM_V00_04_00 (Oct 20, 2017): First release of branch
 ```
