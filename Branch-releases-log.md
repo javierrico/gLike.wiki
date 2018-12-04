@@ -17,30 +17,30 @@
 * Here follows a historical log of the different releases, including the pre-git ones for completeness purposes:
 
 ```
-  MDM_V00: branch with the code prior to the new rc input mode
+MDM_V00: branch with the code prior to the new rc input mode
 
-    MDM_V00_00: first release in MDM_V00, containing the code as it was before the major changes in the input format 
+  MDM_V00_00: first release in MDM_V00, containing the code as it was before the major changes in the input format 
 
-    MDM_V00_01: contains the fix to the treatment of tau as nuisance parameter for the unbinned full likelihood
+  MDM_V00_01: contains the fix to the treatment of tau as nuisance parameter for the unbinned full likelihood
 
 ## Change of nomenclature, three indexes will be used from now on, first for release, second for major revision, third for minor ##
 
-    MDM_V00_02 (~April 2017): is now a branch, it contains the version prior to the change of rc file syntax to accommodate multiple options per lklTerm, also prior to the revision of the simulations`
+  MDM_V00_02 (~April 2017): is now a branch, it contains the version prior to the change of rc file syntax to accommodate multiple options per lklTerm, also prior to the revision of the simulations`
 
-    MDM_V00_03 (June 22, 2017): branch including new rc syntax to accommodate multiple options per lklTerm; all MLkl constructors are now string constructors; simulations have been corrected; possibility to allow for E'-dependent tau uncertainty; remove mentions to Segue; dNdEpFrg contains rates (instead of absolute number of events as before)
+  MDM_V00_03 (June 22, 2017): branch including new rc syntax to accommodate multiple options per lklTerm; all MLkl constructors are now string constructors; simulations have been corrected; possibility to allow for E'-dependent tau uncertainty; remove mentions to Segue; dNdEpFrg contains rates (instead of absolute number of events as before)
 
-      MDM_V00_03_00 (June 22, 2017): First release of branch
+    MDM_V00_03_00 (June 22, 2017): First release of branch
 
-      MDM_V00_03_01 (June 22, 2017): Bug fix in MIACTEventListIRF
+    MDM_V00_03_01 (June 22, 2017): Bug fix in MIACTEventListIRF
 
-      MDM_V00_03_02 (June 22, 2017): Remove deprecated macros/convertSegueIntoIACTFormat.C (it works only in MDM_V02_00)
+    MDM_V00_03_02 (June 22, 2017): Remove deprecated macros/convertSegueIntoIACTFormat.C (it works only in MDM_V02_00)
 
-      MDM_V00_03_03 (June 29, 2017): Restore original binning after simulating sample from off distribution in MBinnedFullLkl; remove obsolete jointLkl.C; jointLklDM.C saves output plots with directory structure
+    MDM_V00_03_03 (June 29, 2017): Restore original binning after simulating sample from off distribution in MBinnedFullLkl; remove obsolete jointLkl.C; jointLklDM.C saves output plots with directory structure
 
-      MDM_V00_03_04 (July 28, 2017): Fix smearing of dN/dE*Aeff by migration matrix and eReso+eBias; if no MIACTIRFandData object is found in input file, try CTAIRF format
+    MDM_V00_03_04 (July 28, 2017): Fix smearing of dN/dE*Aeff by migration matrix and eReso+eBias; if no MIACTIRFandData object is found in input file, try CTAIRF format
 
-    MDM_V00_04 (Oct 20, 2017): branch including the possibility of creating dNdE histograms with TF1 objects; include the possibility of defining dNdE as monochromatic line in the rc file and jointLklDM.C
+  MDM_V00_04 (Oct 20, 2017): branch including the possibility of creating dNdE histograms with TF1 objects; include the possibility of defining dNdE as monochromatic line in the rc file and jointLklDM.C
 
-      MDM_V00_04_00 (Oct 20, 2017): First release of branch
+    MDM_V00_04_00 (Oct 20, 2017): First release of branch
 ```
   
