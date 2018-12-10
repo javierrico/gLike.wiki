@@ -27,4 +27,4 @@ In order allow for gLike future expansion, several actions have been recently ta
 
     and include it in the library path, eg. for Mac:
 
-      `export DYLD_LIBRARY_PATH="${GLIKESYS}:${DYLD_LIBRARY_PATH}"`
+    `export DYLD_LIBRARY_PATH="${GLIKESYS}:${DYLD_LIBRARY_PATH}"`
