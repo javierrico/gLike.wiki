@@ -1,6 +1,6 @@
 # gLike branch/release structure
 
-* gLike origin/master branch will be used for developing new features
+* gLike master branch will be used for developing new features
 * Whenever a stable version is ready for release, a new **_release branch_** will be created, with nomenclature:
 
   v _nn_._mm_
