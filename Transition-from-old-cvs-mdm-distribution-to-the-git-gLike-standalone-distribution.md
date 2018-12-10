@@ -20,3 +20,11 @@ In order allow for gLike future expansion, several actions have been recently ta
 - These changes should be transparent to the user except for two aspects:
 	- The class names are used in the rcfile for the definition of the joint likelihood, and the new naming convention should be used from now on. This means that if you used to run gLike in the old mdm times, you need to change your rcfiles according to the previous table.
 	- Data+IRF input files produced in the format defined in [`MIACTEventListIRF`](https://github.com/javierrico/gLike/blob/master/include/MIACTEventListIRF.h) will not work anymore. The new files should store data+IRF in the format defined in [`FermiTables2016Lkl`](https://github.com/javierrico/gLike/blob/master/include/IactEventListIrf.h). In order to facilitate the conversion, the macro [`convertGLikeInputFiles.C`](https://github.com/javierrico/gLike/blob/master/scripts/convertGLikeInputFiles.C) is provided. For the same reason, the old class [`MIACTEventListIRF`](https://github.com/javierrico/gLike/blob/master/include/MIACTEventListIRF.h) has not been yet removed from gLike yet. Both [`convertGLikeInputFiles.C`](https://github.com/javierrico/gLike/blob/master/scripts/convertGLikeInputFiles.C) and [`MIACTEventListIRF`](https://github.com/javierrico/gLike/blob/master/include/MIACTEventListIRF.h) will be removed from the gLike distribution in future releases.
+
+- Remember also to define the environment variable GLIKESYS pointing to your main gLike directory, e.g., for bash:
+
+    `export GLIKESYS="/Users/rico/gLike/"`
+
+    and include it in the library path, eg. for Mac:
+
+      `export DYLD_LIBRARY_PATH="${GLIKESYS}:${DYLD_LIBRARY_PATH}"`
