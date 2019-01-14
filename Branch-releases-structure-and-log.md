@@ -47,6 +47,6 @@ MDM_V00: branch with the code prior to the new rc input mode
 
     v00.05.00 (Dec 10, 2018): First release of branch
 
-    v00.05.01 (Dec 11, 2018)Include fix to rootlogon.C to run on ROOT v6 by @TarekHC
+    v00.05.01 (Dec 11, 2018): Include fix to rootlogon.C to run on ROOT v6 by @TarekHC
 ```
   
