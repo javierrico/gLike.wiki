@@ -42,5 +42,11 @@ MDM_V00: branch with the code prior to the new rc input mode
   MDM_V00_04 (Oct 20, 2017): branch including the possibility of creating dNdE histograms with TF1 objects; include the possibility of defining dNdE as monochromatic line in the rc file and jointLklDM.C
 
     MDM_V00_04_00 (Oct 20, 2017): First release of branch
+
+  MDM_V00_05 (Dec 10, 2018): First release branch of the GitHub era. Includes new naming convention for classes and new directory structure
+
+    MDM_V00_05_00 (Dec 10, 2018): First release of branch
+
+    MDM_V00_05_00 (Dec 11, 2018)Include fix to rootlogon.C to run on ROOT v6 by @TarekHC
 ```
   
