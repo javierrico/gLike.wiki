@@ -13,7 +13,7 @@ In order allow for gLike future expansion, several actions have been recently ta
   |`MBinnedFullLkl`  | [`Iact1dBinnedLkl`](https://github.com/javierrico/gLike/blob/master/include/Iact1dBinnedLkl.h) |
   |`MBinnedFluxLkl`  | [`FermiTables2016Lkl`](https://github.com/javierrico/gLike/blob/master/include/FermiTables2016Lkl.h) |
   |`MPoissonLkl`  | [`PoissonLkl`](https://github.com/javierrico/gLike/blob/master/include/PoissonLkl.h) |
-  |`MParabolaLkl`  | [`Parabola`](https://github.com/javierrico/gLike/blob/master/include/ParabolaLkl.h) |
+  |`MParabolaLkl`  | [`ParabolaLkl`](https://github.com/javierrico/gLike/blob/master/include/ParabolaLkl.h) |
   |[`MIACTEventListIRF`](https://github.com/javierrico/gLike/blob/master/include/MIACTEventListIRF.h)|[`IactEventListIrf`](https://github.com/javierrico/gLike/blob/master/include/IactEventListIrf.h)| 
 
 
