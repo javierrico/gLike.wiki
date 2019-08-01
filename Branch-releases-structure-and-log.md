@@ -52,5 +52,7 @@ MDM_V00: branch with the code prior to the new rc input mode
   v00.06 (Jan 17, 2019): Release branch for the MAGIC DM workshop in Barcelona. Includes test data and macros.
 
     v00.06.00 (Jan 17, 2019): First release of branch
+
+    v00.06.01 (Aug 01, 2019): Fix error messages when running convertGLikeInputFiles.C
 ```
   
