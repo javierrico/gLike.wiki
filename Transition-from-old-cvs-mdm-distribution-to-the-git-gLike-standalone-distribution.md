@@ -1,6 +1,6 @@
 
 
-In order allow for gLike future expansion, several actions have been recently taken:
+In order allow for gLike future expansion, several actions were taken when moving from the old cvs mdmd to the new git gLike standalone distribution:
 - gLike classes have been removed from the dark matter oriented mdm library and the resulting standalone gLike distribution has been moved to the gitHub repository
 - More importantly, the naming convention of the different classes have changed. The following table provides the correspondence between old and new class names
 
