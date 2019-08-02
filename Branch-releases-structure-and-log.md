@@ -54,5 +54,12 @@ MDM_V00: branch with the code prior to the new rc input mode
     v00.06.00 (Jan 17, 2019): First release of branch
 
     v00.06.01 (Aug 01, 2019): Fix error messages when running convertGLikeInputFiles.C
+
+  v00.07 (Aug 02, 2019): Add Cirelli histograms for ZZ, cc, tt, ee and hh channels; 
+                         Fix (minor) bug in all Cirelli histos (all values below 1e-6 GeV-1 were set to 0);
+                         jointLklDM can now read linear combination of channels from rcfile;
+                         Add new GloryDuckLkl class (lkl vs <sv>) and the possibility to save results into this format
+                         
+    v00.07.00 (Aug 02, 2019): First release of branch 
 ```
   
