@@ -61,5 +61,10 @@ MDM_V00: branch with the code prior to the new rc input mode
                          Add new GloryDuckLkl class (lkl vs <sv>) and the possibility to save results into this format
                          
     v00.07.00 (Aug 02, 2019): First release of branch 
+
+  v00.08 (Aug 09, 2019): Content of bins in histograms parameterizing functions are assumed to be the value of such function at the center of the bin
+                         Cirelli dN/dE histos are redone to cope with previous rule
+                         
+    v00.08.00 (Aug 09, 2019): First release of branch 
 ```
   
