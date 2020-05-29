@@ -64,7 +64,7 @@ typedef struct {
 ```
 and can be filled with the `FillOnEvent` and `FillOffEvent` functions.
 
-#### Tutorial
+#### Check out the data
 Once you build `gLike`, you can examine the ROOT inputs from the ROOT terminal
 ```C++
 root [0] IactEventListIrf *dataset = new IactEventListIrf("dataset1", "root dataset", "data/root/genericIact_dataIRF_01.root")
@@ -75,13 +75,30 @@ ON/OFF Norm (tau): 1.00402 +- 0.00599 (Prob.: -1)
 Observation Time: 162000 s 
 root [2] dataset->PlotOverview()
 ```
-[#TODO: insert image, github wiki allows only urls or relative paths]
-
+![](https://github.com/javierrico/gLike/blob/master/.github/wiki/figures/gLike_root_input.png)
 
 ### FITS format
 
-
-
+#### Check out the data
+You can also examine the FITS inputs from the ROOT terminal
+```C++
+root [0] IactEventListIrf *dataset = new IactEventListIrf("dataset1", "root dataset", "data/fits/obs_id_23523_unbinned_spectrum.fits")
+Info in <IactEventListIrf::LoadFITS>: loading the dataset in: data/fits/obs_id_23523_unbinned_spectrum.fits
+Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
+Warning in <TFITSHDU::LoadHDU>: error opening FITS file. Column type 81 is currently not supported
+Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
+Warning in <TFITSHDU::LoadHDU>: error opening FITS file. Column type 81 is currently not supported
+Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
+Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
+Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
+(IactEventListIrf *) 0x7fa491686b00
+root [1] dataset->Print()
+Energy Range: 1 - 1e+06 GeV 
+ON/OFF Norm (tau): 12 +- 0 (Prob.: -1)
+Observation Time: 1581.74 s 
+root [2] dataset->PlotOverview()
+```
+![](https://github.com/javierrico/gLike/blob/master/.github/wiki/figures/gLike_fits_input.png)
 
 ## Binned data formats
 
