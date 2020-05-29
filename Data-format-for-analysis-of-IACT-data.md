@@ -28,8 +28,8 @@ Additional IRFs available are:
 
 ### ROOT format
 Examples of input ROOT files are available in `gLike/data/root`.    
-The data format of the ROOT files is directly defined by the `IactEventListIrf` class. The ROOT input is indeed an instance of the such class written in a ROOT file.    
-Follows a schema of the class attributes, specifying the information you should extract from your IACT data (and the ROOT types you should generate from them) in order to produce a `gLike` ROOT input.
+The data format of the ROOT files is directly defined by the `IactEventListIrf` class. A `gLike` ROOT input is nothing more than an instance of such class written in a ROOT file.    
+Follows a schema of the class attributes, listing the information you should extract from your IACT data (and the ROOT types you should generate from them) in order to produce a `gLike` ROOT input.
 
 | quantity / component                  | attribute     | ROOT type   | mandatory? 
 |:--------------------------------------|:--------------|:------------|:-----------
@@ -49,8 +49,38 @@ Follows a schema of the class attributes, specifying the information you should 
 | `dN/(dE' dt)` vs `log(E')` for background events  | `fHdNdEpBkg` | `TH1F*` | no
 | `dN/(dE' dt)` vs `log(E')` for foreground events  | `fHdNdEpFrg` | `TH1F*` | no
 
+the `TNtupleD` entries have the following structure
+```C++
+// structure to read the events from the NTuple
+typedef struct {
+  Double_t  E;        // [GeV] measured energy of event
+  Double_t  pointRA;  // [deg] RA of telescope pointing direction
+  Double_t  pointDEC; // [deg] DEC of telescope pointing direction
+  Double_t  dRA;      // [deg] distance to pointing direction in the RA axis
+  Double_t  dDEC;     // [deg] distance to pointing direction in the DEC axis
+  Double_t  t;        // [MJD] arrival time
+  Double_t  had;      // [1]   hadronness
+} IactEvent_t;
+```
+and can be filled with the `FillOnEvent` and `FillOffEvent` functions.
+
+#### Tutorial
+Once you build `gLike`, you can examine the ROOT inputs from the ROOT terminal
+```C++
+root [0] IactEventListIrf *dataset = new IactEventListIrf("dataset1", "root dataset", "data/root/genericIact_dataIRF_01.root")
+(IactEventListIrf *) 0x7fd67608c570
+root [1] dataset->Print()
+Energy Range: 59.2 - 10000 GeV 
+ON/OFF Norm (tau): 1.00402 +- 0.00599 (Prob.: -1)
+Observation Time: 162000 s 
+root [2] dataset->PlotOverview()
+```
+[#TODO: insert image, github wiki allows only urls or relative paths]
+
 
 ### FITS format
+
+
 
 
 ## Binned data formats
