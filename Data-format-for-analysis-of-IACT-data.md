@@ -77,20 +77,17 @@ root [2] dataset->PlotOverview()
 ```
 ![](https://github.com/javierrico/gLike/blob/master/.github/wiki/figures/gLike_root_input.png)
 
+
 ### FITS format
 
-#### Check out the data
-You can also examine the FITS inputs from the ROOT terminal
+The FITS input definition is based on the standard defined in the [Data formats for gamma-ray astronomy](https://gamma-astro-data-formats.readthedocs.io/en/latest/). We rely on an external software to generate `gLike` FITS input, specifically on [gammapy](https://gammapy.org).
+
+To generate `gLike` FITS inputs check the example of unbinned spectral data extraction in [gammapy-extra](https://github.com/gammapy/gammapy-extra/tree/master/experiments/unbinned_spectrum_dataset); there you will find a script reducing some DL3 data from the latest [H.E.S.S. public data release](https://www.mpi-hd.mpg.de/hfm/HESS/pages/dl3-dr1/) in an unbinned format readable by `gLike`.
+The unbinned FITS format is based on the [1D counts spectral data](https://gamma-astro-data-formats.readthedocs.io/en/latest/spectra/ogip/index.html) definition in the __data formats for gamma-ray astronomy__ documentation, it would be good to familiarise yourself with the concepts therein.
+
+The `IactEventListIrf` class automatically digest FITS files, as an example try:
 ```C++
-root [0] IactEventListIrf *dataset = new IactEventListIrf("dataset1", "root dataset", "data/fits/obs_id_23523_unbinned_spectrum.fits")
-Info in <IactEventListIrf::LoadFITS>: loading the dataset in: data/fits/obs_id_23523_unbinned_spectrum.fits
-Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
-Warning in <TFITSHDU::LoadHDU>: error opening FITS file. Column type 81 is currently not supported
-Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
-Warning in <TFITSHDU::LoadHDU>: error opening FITS file. Column type 81 is currently not supported
-Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
-Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
-Info in <TFITSHDU::LoadHDU>: The selected HDU contains a Table Extension
+root [0] IactEventListIrf *dataset = new IactEventListIrf("dataset1", "fits dataset", "data/fits/obs_id_23523_unbinned_spectrum.fits")
 (IactEventListIrf *) 0x7fa491686b00
 root [1] dataset->Print()
 Energy Range: 1 - 1e+06 GeV 
@@ -99,6 +96,8 @@ Observation Time: 1581.74 s
 root [2] dataset->PlotOverview()
 ```
 ![](https://github.com/javierrico/gLike/blob/master/.github/wiki/figures/gLike_fits_input.png)
+
+**Note** a patch in ROOT was needed to allow reading the complicated structure of the migration matrix in these FITS data. Therefore `gLike` supports FITS data input only if you are using a recent ROOT version `> 6.20.04`.
 
 ## Binned data formats
 
