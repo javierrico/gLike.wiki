@@ -1,0 +1,58 @@
+# Introduction
+
+This wiki page describes the data formats accepted by gLike to perform likelihood analysis with Imaging Air Cherenkov Telescopes (IACTs) data, i.e. when using the classes `Iact1dUnbinnedLkl` and `Iact1dBinnedLkl`.
+
+A good introduction to the data format for IACT (and gamma-ray instruments in general) can be found in the [Data formats for gamma-ray astronomy](https://gamma-astro-data-formats.readthedocs.io/en/latest/) documentation.
+This wikipage assumes you are familiar with the concepts therein.
+
+
+## Unbinned data formats
+
+Unbinned data formats consists basically of **event lists** and **Instrument Response Function** (IRF). As we shall see, additional components to be included in the likelihood analysis can be specified.   
+The `IactEventListIrf` class represents the interface between the physical data (in ROOT or FITS format) and the likelihood object `Iact1dUnbinnedLkl`. We provide an abstract description of its content first, followed by a more detailed description of the possible input format.
+
+
+### `IactEventListIrf`    
+
+- **Event Lists**: two distinct lists of events are provided: one from a signal (or ON) sky region, the other from a background (or OFF) sky region. Each event in the list carries the information on its estimated energy (`E'`), coordinates (`RA` and `DEC`) and timestamp (`t`). At the moment only energy-dependent analysis are performed, so the coordinates and timestamps can be omitted (or inserted as null);  
+- **IRF components**: `gLike` can accept different IRF components with effective area and migration matrix constituting a minimum to perform a classical 1D analysis.    
+Additional IRFs available are:
+  - effective area of the OFF region,
+  - bias and resolution of the migration matrix in place of the latter;
+- mandatory for the likelihood computation are the **observation effective time** and the **ON to OFF exposures ratio**;
+- **additional likelihood components** that can be specified are:
+  - histogram of `dN/(dE' dt)` vs `log(E')` for background events,
+  - histogram of `dN/(dE' dt)` vs `log(E')` for foreground events (i.e. those produced by a nuisance gamma-ray source in the ON region).
+
+**Note on units**: energies are specified in units of `log10(E / GeV)`, times in `s`, effective areas in `cm^2`.
+
+### ROOT format
+Examples of input ROOT files are available in `gLike/data/root`.    
+The data format of the ROOT files is directly defined by the `IactEventListIrf` class. The ROOT input is indeed an instance of the such class written in a ROOT file.    
+Follows a schema of the class attributes, specifying the information you should extract from your IACT data (and the ROOT types you should generate from them) in order to produce a `gLike` ROOT input.
+
+| quantity / component                  | attribute     | ROOT type   | mandatory? 
+|:--------------------------------------|:--------------|:------------|:-----------
+| ON event list                         | `fOnSample`   | `TNtupleD*` | yes        
+| OFF event list                        | `fOffSample`  | `TNtupleD*` | yes        
+| minimum estimated energy              | `fEpmin`      | `Double_t`  | no         
+| minimum estimated energy              | `fEpmax`      | `Double_t`  | no         
+| ON to OFF exposure ratio              | `fTau`        | `Double_t`  | yes        
+| ON to OFF exposure ratio stat. error  | `fDTau`       | `Double_t`  | no         
+| probability value of ON/OFF agreement | `fTauPValue`  | `Double_t`  | no         
+| observation time                      | `fObsTime`    | `Double_t`  | yes        
+| effective area                        | `fHAeff`      | `TH1F*`     | yes        
+| effective area for the OFF region     | `fHAeffOff`   | `TH1F*`     | no                         
+| resolution of the energy dispersion   | `fGEreso`     | `TGraph*`   | no (if `fMigMatrix` non-empty)
+| bias of the energy dispersion         | `fGEbias`     | `TGraph*`   | no (if `fMigMatrix` non-empty)
+| migration matrix                      | `fMigMatrix`  | `TH2F*`     | no (if `fGEreso` and `fGEbias` non-empty)
+| `dN/(dE' dt)` vs `log(E')` for background events  | `fHdNdEpBkg` | `TH1F*` | no
+| `dN/(dE' dt)` vs `log(E')` for foreground events  | `fHdNdEpFrg` | `TH1F*` | no
+
+
+### FITS format
+
+
+## Binned data formats
+
+This section will be completed once `Iact1dBinnedLkl` will be made independent from `Iact1dUnbinnedLkl` (at the moment the former inherits from the latter)
