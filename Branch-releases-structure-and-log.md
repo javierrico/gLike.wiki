@@ -12,7 +12,7 @@
   where we have added to the release branch indexes, a new 2-digit release index _ll_. 
   The first release (i.e. _ll_=00) of a given release branch will coincide with the separation point between the master and the release branches
 
-* The first release branch will be named v00.05, because indexes up to v00.04 where used in the now deprecated cvs mdm repository that used to contain gLike.
+* The first release branch will be named v00.05, because indexes up to v00.04 were used in the now deprecated cvs mdm repository that used to contain gLike.
 
 * Here follows a historical log of the different releases, including the pre-git ones for completeness purposes:
 
