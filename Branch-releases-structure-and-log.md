@@ -66,5 +66,15 @@ MDM_V00: branch with the code prior to the new rc input mode
                          Cirelli dN/dE histos are redone to cope with previous rule
                          
     v00.08.00 (Aug 09, 2019): First release of branch 
+
+  v00.09 (Jul 30, 2020): Add possibility of producing DM search output in the GloryDuck format
+                         Add script to compute DM limits confidence level bands
+                         Add possibility to initialise IactEventListIrf from gammapy FITS files
+                         Add brane tension plot when looking for branon DM
+                         Add test suites for PoissonLkl.h, JointLkl.h and IactEventListIrf.h
+                         Add the possibility of building gLike with cmake
+                         Add metadata for publication in Zenodo and ESCAPE Zenodo community
+                         
+    v00.09.00 (Jul 30, 2020): First release of branch 
 ```
   
