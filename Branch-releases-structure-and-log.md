@@ -76,5 +76,8 @@ MDM_V00: branch with the code prior to the new rc input mode
                          Add metadata for publication in Zenodo and ESCAPE Zenodo community
                          
     v00.09.00 (Jul 30, 2020): First release of branch 
+
+    v00.09.01 (Sep 02, 2020): Fix small bug when reading an input file (if you have not noticed this does not affect you)
+                              Add the Zenodo references to the README (no effect on the code)
 ```
   
