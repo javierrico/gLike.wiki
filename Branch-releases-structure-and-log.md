@@ -83,4 +83,6 @@ MDM_V00: branch with the code prior to the new rc input mode
     v00.09.02 (Sep 14, 2020): Small changes related to adding the seed input string for the GloryDuck files in simulations
                               Fix bug in parabolas display
 
+    v00.09.03 (Sep 12, 202º): Fix the quark term in the branon analysis (should not affect any other analysis)
+
   
