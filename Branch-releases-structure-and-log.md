@@ -98,6 +98,7 @@ MDM_V00: branch with the code prior to the new rc input mode
                          Add neutrino and secluded gamma-ray production channels from Cirelli (arXiv:1012.4515)
                          Update documentation
                          Add metadata for automatic documentation in Zenodo entries
-                         Many minor bug fixes                          
+                         Many minor bug fixes    
+                      
     v00.10.00 (Dec 09, 2020): First release of branch 
   
