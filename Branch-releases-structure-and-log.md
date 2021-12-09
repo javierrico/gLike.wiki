@@ -85,4 +85,19 @@ MDM_V00: branch with the code prior to the new rc input mode
 
     v00.09.03 (Mar 12, 2021): Fix the quark term in the branon analysis (should not affect any other analysis)
 
+  v00.10 (Dec  9, 2021): CMake becomes the only and improved code building method 
+                         MIactEventListAndIRF deprecated (use v00.09 series if you need to convert data from the old format)
+                         Root macros have been replaced by executables
+                         In jointLklDM, add the possibility of simulating a DM signal with values of: process 
+                           (annihilation or decay), channel (bb, tautau, ...), mass and alpha (<sv> or 1/tau) 
+                           independent from those used to construct the likelihood to be maximized
+                         In jointLklDM, add the possibility of analyzing FermiTables2016Lkl objects. This allows to reproduce,
+                           e.g. the results of papers: Ackermann, M. et al. Phys. Rev. Lett., 115 (2015) 231301 (see 
+                           rcfiles/LAT_dSph_2015_jointLklDM.rc) and Ahnen et al. JCAP 02 (2016) 039 (you need access to Segue 1 
+                           MAGIC internal data for that, though)
+                         Add neutrino and secluded gamma-ray production channels from Cirelli (arXiv:1012.4515)
+                         Update documentation
+                         Add metadata for automatic documentation in Zenodo entries
+                         Many minor bug fixes                          
+    v00.10.00 (Dec 09, 2020): First release of branch 
   
