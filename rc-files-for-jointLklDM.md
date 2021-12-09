@@ -2,8 +2,7 @@ You can find an example at
 
 `rcfile/jointLklDM.rc`
 
-The different keywords and their meaning are documented directly in the rc file. 
-Here we explain in more detail how to configure the joint likelihood
+The different keywords and their meaning are documented directly in the rc file. Here we explain in more detail how to configure the joint likelihood
 
 You must include one line per likelihood function term, with the following general sintaxis:
 
