@@ -100,5 +100,12 @@ MDM_V00: branch with the code prior to the new rc input mode
                          Add metadata for automatic documentation in Zenodo entries
                          Many minor bug fixes    
                       
-    v00.10.00 (Dec 09, 2020): First release of branch 
+    v00.10.00 (Dec 09, 2021): First release of branch 
+
+    v00.10.01 (Jan 21, 2022): Fix possibility of calling a null pointer when plotting the residual histograms for Iact1dBinnedLkl
+                              Fix the format of the computeCLBands input files to make it compatible with the new output filename 
+                              convention of jointLklDM
+                              In the Iact1dBinnedLkl likelihood, avoid passing non-positive tau values for the normalization to 
+                              the bins
+
   
