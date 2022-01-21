@@ -108,4 +108,7 @@ MDM_V00: branch with the code prior to the new rc input mode
                               In the Iact1dBinnedLkl likelihood, avoid passing non-positive tau values for the normalization to 
                               the bins
 
+    v00.10.01 (Jan 21, 2022): Fix .zenodo.json with correct version and publication date so that they are properly displayed at 
+                              the Zenodo repository
+
   
